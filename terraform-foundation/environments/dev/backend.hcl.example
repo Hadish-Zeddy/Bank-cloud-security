@@ -1,0 +1,2 @@
+# Copy to backend.hcl and replace with your actual S3 bucket name.
+bucket = "REPLACE_WITH_YOUR_UNIQUE_STATE_BUCKET_NAME"
